@@ -1,24 +1,28 @@
+'''
+登录新浪微博
+'''
 import logging,allure
 import pytest,time
 from base import base
 
+packageName = 'com.sina.weibo'
 
 @pytest.mark.uc
-def test_logIn(logger):
+def test_logInSina(logger):
     with allure.step('链接设备'):
         try:
             dev = base.myDevices()
             logger.info('设备链接成功')
         except Exception as e:
-            logger.error(f'设备链接失败{e}')
+            logger.error(f'设备链接失败')
             raise '设备链接失败'
 
     with allure.step('开启app'):
         try:
             logger.info('开启新浪微博app')
-            dev.startApp(appName='com.sina.weibo')
+            dev.startApp(appName=packageName)
         except Exception as e:
-            logger.error(f'开启app失败:{e}')
+            logger.error(f'开启app失败')
             screenShot = dev.getScreenshot('开启app失败')
             allure.attach.file(screenShot,name='失败截图',attachment_type=allure.attachment_type.PNG)
             raise '开启app失败'
@@ -30,7 +34,7 @@ def test_logIn(logger):
             assert res
             time.sleep(3)
         except Exception as e:
-            logger.error(f'未等待到用户协议和隐私条款出现:{e}')
+            logger.error(f'未等待到用户协议和隐私条款出现')
             screenShot = dev.getScreenshot('协议和隐私条款')
             allure.attach.file(screenShot,name='失败截图',attachment_type=allure.attachment_type.PNG)
             raise '未等待到用户协议和隐私条款出现'
@@ -67,11 +71,13 @@ def test_logIn(logger):
     with allure.step('进入登录页面'):
         try:
             logger.info('点击我')
-            x,y=dev.getCenterByXpath(ele='(//android.widget.FrameLayout)[60]')
-            logger.info(f'获取到我的坐标为：{x},{y}')
-            time.sleep(1)
-            logger.info('点击我的坐标')
-            dev.clickByXY(x=x,y=y)
+            # x,y=dev.getCenterByXpath(ele='(//android.widget.FrameLayout)[60]')
+            # logger.info(f'获取到我的坐标为：{x},{y}')
+            # time.sleep(1)
+            # logger.info('点击我的坐标')
+            # dev.clickByXY(x=x,y=y)
+            devInfo = dev.getDevInfo()
+            dev.clickByXY(devInfo['displayWidth']*0.9,devInfo['displayHeight']*0.98)
             time.sleep(3)
             logger.info('等待登录界面出现')
             res = dev.waitById(ele='com.sina.weibo:id/tv_login_sms_title',timeout=30)
@@ -102,7 +108,7 @@ def test_logIn(logger):
             dev.clickByText(ele = '同意并登录')
             time.sleep(3)
         except Exception as e:
-            logger.error(f'登录失败{e}')
+            logger.error(f'登录失败')
             screenShot = dev.getScreenshot('登录失败')
             allure.attach.file(screenShot,name='失败截图',attachment_type=allure.attachment_type.PNG)
             raise '登录失败'

@@ -10,6 +10,9 @@ class myDevices():
         self.dev.wait_timeout = 5
         # self.dev.click_post_delay(0.5)
 
+    def getDevInfo(self)->dict:
+        return self.dev.info
+
     def startApp(self, appName):
         self.dev.app_start(appName)
 

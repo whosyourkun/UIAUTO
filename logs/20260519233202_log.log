@@ -1,0 +1,28 @@
+2026-05-19 23:32:02,102 - __name__ - INFO - conftest.py:24 - 链接的设备为emulator-5554
+2026-05-19 23:32:02,201 - __name__ - INFO - deviceInit.py:7 - 已安装ATX,无需再次安装
+2026-05-19 23:32:02,201 - __name__ - INFO - conftest.py:42 - test setup.....
+2026-05-19 23:32:02,209 - __name__ - INFO - conftest.py:45 - 清理历史reports:['d911aaf4-8671-44fc-a442-df0bc61e0c04-result.json', 'd564e13b-93cf-433a-aa34-6fb160449bc7-container.json', '8caea0a6-00d6-47d1-865b-46c9d4f41af6-container.json', '10a9b07a-5511-49ca-ba59-ed367c65cc29-container.json']
+2026-05-19 23:32:02,210 - __name__ - INFO - conftest.py:48 - 执行命令rm -rf /Users/whosyourkun/VScodeProjuects/UIautotest/reports/d911aaf4-8671-44fc-a442-df0bc61e0c04-result.json
+2026-05-19 23:32:02,224 - __name__ - INFO - conftest.py:48 - 执行命令rm -rf /Users/whosyourkun/VScodeProjuects/UIautotest/reports/d564e13b-93cf-433a-aa34-6fb160449bc7-container.json
+2026-05-19 23:32:02,230 - __name__ - INFO - conftest.py:48 - 执行命令rm -rf /Users/whosyourkun/VScodeProjuects/UIautotest/reports/8caea0a6-00d6-47d1-865b-46c9d4f41af6-container.json
+2026-05-19 23:32:02,235 - __name__ - INFO - conftest.py:48 - 执行命令rm -rf /Users/whosyourkun/VScodeProjuects/UIautotest/reports/10a9b07a-5511-49ca-ba59-ed367c65cc29-container.json
+2026-05-19 23:32:03,377 - __name__ - INFO - test_LogInSina.py:15 - 设备链接成功
+2026-05-19 23:32:03,377 - __name__ - INFO - test_LogInSina.py:22 - 开启新浪微博app
+2026-05-19 23:32:05,232 - __name__ - INFO - test_LogInSina.py:32 - 等待用户协议和隐私条款出现
+2026-05-19 23:32:13,093 - __name__ - INFO - test_LogInSina.py:43 - 点击同意并继续
+2026-05-19 23:32:16,414 - __name__ - INFO - test_LogInSina.py:46 - 等待授权弹窗出现
+2026-05-19 23:32:22,309 - __name__ - INFO - test_LogInSina.py:58 - 点击允许
+2026-05-19 23:32:29,118 - __name__ - INFO - test_LogInSina.py:73 - 点击我
+2026-05-19 23:32:32,322 - __name__ - INFO - test_LogInSina.py:82 - 等待登录界面出现
+2026-05-19 23:32:35,415 - __name__ - INFO - test_LogInSina.py:94 - 点击邮箱登录
+2026-05-19 23:32:36,678 - __name__ - INFO - test_LogInSina.py:97 - 输入账号：535362810@qq.com
+2026-05-19 23:32:37,949 - __name__ - INFO - test_LogInSina.py:100 - 输入密码: zdk19930323
+2026-05-19 23:32:41,095 - __name__ - INFO - test_LogInSina.py:103 - 点击登录
+2026-05-19 23:32:41,614 - __name__ - INFO - test_LogInSina.py:105 - 等待用户协议与隐私条款
+2026-05-19 23:32:41,896 - __name__ - INFO - test_LogInSina.py:107 - 点击同意并登录
+2026-05-19 23:32:45,108 - __name__ - INFO - conftest.py:53 - test teardown.....
+2026-05-19 23:32:45,108 - __name__ - INFO - conftest.py:55 - 执行命令:adb shell pm clear com.sina.weibo
+2026-05-19 23:32:47,216 - __name__ - INFO - conftest.py:57 - 命令执行结果：Success
+
+2026-05-19 23:32:47,239 - __name__ - INFO - conftest.py:59 - tempsList:[]
+2026-05-19 23:32:47,240 - __name__ - INFO - conftest.py:67 - temps文件夹下无文件
